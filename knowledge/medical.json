@@ -1,0 +1,106 @@
+{
+  "fever": {
+    "definition": "Body temperature above 100.4°F (38°C)",
+    "common_causes": [
+      "Viral infection (cold, flu)",
+      "Bacterial infection",
+      "Inflammation",
+      "Heat exhaustion",
+      "Medication side effects"
+    ],
+    "home_care": [
+      "Rest and sleep",
+      "Stay hydrated",
+      "Take lukewarm baths",
+      "Wear light clothing",
+      "Monitor temperature"
+    ],
+    "warning_signs": [
+      "Fever over 103°F",
+      "Lasts more than 3 days",
+      "Severe headache",
+      "Difficulty breathing",
+      "Confusion or lethargy",
+      "Rash accompanying fever"
+    ]
+  },
+  "headache": {
+    "definition": "Pain in the head or neck area",
+    "common_causes": [
+      "Tension stress",
+      "Dehydration",
+      "Sleep deprivation",
+      "Caffeine withdrawal",
+      "Eye strain",
+      "Sinus infection"
+    ],
+    "home_care": [
+      "Rest in a dark, quiet room",
+      "Apply cold/warm compress",
+      "Stay hydrated",
+      "Gentle neck stretches",
+      "Relaxation techniques",
+      "Over-the-counter pain reliever"
+    ],
+    "warning_signs": [
+      "Sudden severe headache",
+      "Neck stiffness",
+      "Fever and headache together",
+      "Vision changes",
+      "Confusion",
+      "Weakness or numbness"
+    ]
+  },
+  "cough": {
+    "definition": "Sudden expulsion of air from lungs",
+    "common_causes": [
+      "Cold or flu",
+      "Allergies",
+      "Asthma",
+      "Post-nasal drip",
+      "Acid reflux",
+      "Dry air"
+    ],
+    "home_care": [
+      "Stay hydrated",
+      "Use honey (for adults)",
+      "Throat lozenges",
+      "Humidifier",
+      "Avoid irritants and smoke",
+      "Warm tea"
+    ],
+    "warning_signs": [
+      "Coughing up blood",
+      "Difficulty breathing",
+      "Chest pain",
+      "Cough lasting more than 2 weeks",
+      "Wheezing",
+      "High fever"
+    ]
+  },
+  "chest_pain": {
+    "definition": "Discomfort in chest area",
+    "common_causes": [
+      "Muscle strain",
+      "Anxiety",
+      "Indigestion",
+      "Pleurisy",
+      "Costochondritis"
+    ],
+    "home_care": [
+      "Rest",
+      "Apply heat",
+      "Anti-inflammatory medication",
+      "Deep breathing",
+      "Relaxation"
+    ],
+    "warning_signs": [
+      "CALL 911: Crushing, severe pressure",
+      "CALL 911: Shortness of breath",
+      "CALL 911: Pain radiating to arm/jaw",
+      "CALL 911: Dizziness or sweating",
+      "Persistent pain",
+      "Pain with exertion"
+    ]
+  }
+}

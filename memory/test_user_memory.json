@@ -1,0 +1,12 @@
+{
+  "user_id": "test_user",
+  "conversation_history": [],
+  "user_profile": {
+    "health_conditions": [],
+    "allergies": [],
+    "medications": [],
+    "age_group": null,
+    "notes": []
+  },
+  "saved_at": "2026-07-06T20:16:42.882504"
+}
